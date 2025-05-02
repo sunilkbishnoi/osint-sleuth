@@ -1,0 +1,7 @@
+site:github.com {username}
+site:medium.com {username}
+site:pastebin.com {username}
+site:linkedin.com/in {username}
+intitle:"index of" {username}
+filetype:pdf {username}
+inurl:users {username}
